@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CHAUDHARY DECOR - Work Manager</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="topbar">CHAUDHARY DECOR - WORK MANAGEMENT</div>
+
+<div class="login-wrapper" id="login">
+    <div class="box login-box">
+        <h2>Login</h2>
+
+        <select id="roleSelect">
+            <option value="admin">Admin</option>
+            <option value="manager">Manager</option>
+        </select>
+
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="enter()">Login</button>
+    </div>
+</div>
+
+<div id="app" class="hidden">
+
+    <div class="box header-box">
+        <div class="brand">CHAUDHARY DECOR</div>
+
+        <div>
+            <span id="roleLabel"></span>
+            <button onclick="logout()">Logout</button>
+        </div>
+
+        <button id="newBtn" onclick="newProject()">New Project</button>
+    </div>
+
+    <div id="projectsDiv" class="projects-grid"></div>
+
+    <div id="projectView" class="hidden"></div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
